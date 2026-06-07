@@ -24,5 +24,5 @@ yarn-error.log*
 .env.local
 .env.*.local
 
-# Release artifacts（zip はローカルで作って Releases に添付するので追跡しない）
+# Release artifacts
 *.zip
