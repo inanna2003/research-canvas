@@ -1,0 +1,31 @@
+{
+  "name": "research-canvas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web リサーチで集めた情報をカード化し関係性を結びつける Chrome 拡張機能",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.4.2",
+    "clsx": "^2.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.6",
+    "@types/chrome": "^0.0.304",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@wxt-dev/module-react": "^1.1.3",
+    "tailwindcss": "^4.0.6",
+    "typescript": "^5.7.3",
+    "wxt": "^0.20.6"
+  }
+}

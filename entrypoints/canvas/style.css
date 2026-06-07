@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+@import '@xyflow/react/dist/style.css';
+
+/* リサーチツールに合わせた、紙・インクの落ち着いたエディトリアル配色 */
+@theme {
+  --color-paper: #f6f2ea;
+  --color-paper-raised: #fffdf8;
+  --color-ink: #211c17;
+  --color-ink-soft: #6b6055;
+  --color-line: #e2dacb;
+  --color-accent: #8a5a2b;
+
+  /* 関係性ラベルの色（設計書 §5-3 のエッジ視覚仕様と対応） */
+  --color-rel-support: #2f7d4f;
+  --color-rel-contradict: #c2452e;
+  --color-rel-reference: #2f6db5;
+  --color-rel-pending: #c79212;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    /* ごく薄い紙目のテクスチャで平坦さを避ける */
+    background-image: radial-gradient(
+      var(--color-line) 0.5px,
+      transparent 0.5px
+    );
+    background-size: 22px 22px;
+  }
+}
+
+/* React Flow の既定ドット背景は自前テーマに合わせて控えめにする */
+.react-flow__background {
+  opacity: 0.6;
+}

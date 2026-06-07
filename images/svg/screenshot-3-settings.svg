@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <pattern id="dot3" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.6" fill="#e2dacb" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="800" fill="#f6f2ea" />
+
+  <!-- Left sidebar (minimal — focused on settings) -->
+  <rect x="0" y="0" width="288" height="800" fill="#fffdf8" />
+  <line x1="288" y1="0" x2="288" y2="800" stroke="#e2dacb" />
+  <g transform="translate(16, 22)">
+    <text x="0" y="18" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="500" fill="#211c17">Toolbox</text>
+    <text x="0" y="36" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">12 items · shared</text>
+  </g>
+  <g transform="translate(12, 86)">
+    <rect width="264" height="50" rx="6" fill="#fffdf8" stroke="#e2dacb" />
+    <rect x="0" y="0" width="3" height="50" rx="1.5" fill="#2f6db5" />
+    <text x="14" y="22" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="600" fill="#211c17">Attention is all you need</text>
+    <text x="14" y="36" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#6b6055">arxiv.org/abs/1706...</text>
+  </g>
+  <g transform="translate(12, 146)">
+    <rect width="264" height="50" rx="6" fill="#fffdf8" stroke="#e2dacb" />
+    <rect x="0" y="0" width="3" height="50" rx="1.5" fill="#8a5a2b" />
+    <text x="14" y="22" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="600" fill="#211c17">scaling-laws-2020.pdf</text>
+  </g>
+
+  <!-- Nav -->
+  <g transform="translate(12, 720)">
+    <line x1="-12" y1="-12" x2="276" y2="-12" stroke="#e2dacb" />
+    <rect width="264" height="32" rx="6" fill="transparent" />
+    <text x="16" y="20" font-family="'IBM Plex Sans', sans-serif" font-size="13" fill="#6b6055">▦  Canvas</text>
+    <rect y="38" width="264" height="32" rx="6" fill="#8a5a2b" fill-opacity="0.10" />
+    <text x="16" y="58" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="600" fill="#211c17">⚙  Settings</text>
+  </g>
+
+  <!-- Right pane header -->
+  <g transform="translate(288, 0)">
+    <rect x="0" y="0" width="992" height="54" fill="#fffdf8" />
+    <line x1="0" y1="54" x2="992" y2="54" stroke="#e2dacb" />
+    <text x="22" y="34" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="600" fill="#211c17">ResearchCanvas</text>
+    <text x="190" y="34" font-family="'IBM Plex Sans', sans-serif" font-size="18" fill="#6b6055">/</text>
+    <text x="208" y="34" font-family="'IBM Plex Sans', sans-serif" font-size="13" fill="#6b6055">Settings</text>
+
+    <!-- Settings content -->
+    <g transform="translate(176, 70)">
+      <text x="0" y="36" font-family="Fraunces, Georgia, serif" font-size="32" font-weight="600" fill="#211c17">Settings</text>
+
+      <!-- PDF section -->
+      <g transform="translate(0, 80)">
+        <text x="0" y="14" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="600" fill="#211c17">Default PDF behavior</text>
+        <text x="0" y="32" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">How ‘Open PDF’ behaves on PDF and paper cards.</text>
+        <g transform="translate(0, 48)">
+          <rect width="296" height="58" rx="8" fill="#fffdf8" stroke="#8a5a2b" />
+          <text x="14" y="22" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="500" fill="#211c17">New tab</text>
+          <text x="14" y="40" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">Open in a new tab</text>
+        </g>
+        <g transform="translate(312, 48)">
+          <rect width="296" height="58" rx="8" fill="#fffdf8" stroke="#e2dacb" />
+          <text x="14" y="22" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="500" fill="#211c17">Picture in Picture</text>
+          <text x="14" y="40" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">Open in a small floating window (Chrome 116+)</text>
+        </g>
+      </g>
+
+      <!-- Selection key section -->
+      <g transform="translate(0, 224)">
+        <text x="0" y="14" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="600" fill="#211c17">Selection modifier key</text>
+        <text x="0" y="32" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">Hold this key and click to add/remove a selection, or drag to box-select.</text>
+        <g transform="translate(0, 48)">
+          <rect width="120" height="30" rx="5" fill="#fffdf8" stroke="#e2dacb" />
+          <text x="12" y="20" font-family="'IBM Plex Sans', sans-serif" font-size="13" fill="#211c17">Shift</text>
+          <text x="106" y="20" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">▾</text>
+        </g>
+      </g>
+
+      <!-- Relation types section -->
+      <g transform="translate(0, 332)">
+        <g>
+          <text x="0" y="14" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="600" fill="#211c17">Relation types</text>
+          <g transform="translate(540, 0)">
+            <rect width="80" height="22" rx="5" fill="#fffdf8" stroke="#e2dacb" />
+            <text x="40" y="15" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="11" font-weight="500" fill="#211c17">+ Add type</text>
+          </g>
+        </g>
+        <text x="0" y="32" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#6b6055">Name, color, line style, and start/end arrows per relation.</text>
+
+        <!-- Type row 1: supports -->
+        <g transform="translate(0, 48)">
+          <rect width="620" height="44" rx="8" fill="#fffdf8" stroke="#e2dacb" />
+          <rect x="10" y="8" width="28" height="28" rx="4" fill="#2f7d4f" />
+          <rect x="46" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="56" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">supports</text>
+          <rect x="156" y="11" width="80" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="166" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">Solid</text>
+          <rect x="246" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="256" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">Start: None</text>
+          <rect x="356" y="11" width="120" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="366" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">End: Filled arrow</text>
+          <!-- preview line -->
+          <line x1="488" y1="22" x2="584" y2="22" stroke="#2f7d4f" stroke-width="2" marker-end="url(#a-sup)" />
+          <text x="596" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="16" fill="#6b6055">🗑</text>
+        </g>
+
+        <!-- Type row 2: contradicts -->
+        <g transform="translate(0, 100)">
+          <rect width="620" height="44" rx="8" fill="#fffdf8" stroke="#e2dacb" />
+          <rect x="10" y="8" width="28" height="28" rx="4" fill="#c2452e" />
+          <rect x="46" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="56" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">contradicts</text>
+          <rect x="156" y="11" width="80" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="166" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">Dashed</text>
+          <rect x="246" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="256" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">Start: None</text>
+          <rect x="356" y="11" width="120" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="366" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">End: Filled arrow</text>
+          <line x1="488" y1="22" x2="584" y2="22" stroke="#c2452e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a-con)" />
+          <text x="596" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="16" fill="#6b6055">🗑</text>
+        </g>
+
+        <!-- Type row 3: references -->
+        <g transform="translate(0, 152)">
+          <rect width="620" height="44" rx="8" fill="#fffdf8" stroke="#e2dacb" />
+          <rect x="10" y="8" width="28" height="28" rx="4" fill="#2f6db5" />
+          <rect x="46" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="56" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">references</text>
+          <rect x="156" y="11" width="80" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="166" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">Solid</text>
+          <rect x="246" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="256" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">Start: None</text>
+          <rect x="356" y="11" width="120" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="366" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">End: Filled arrow</text>
+          <line x1="488" y1="22" x2="584" y2="22" stroke="#2f6db5" stroke-width="2" marker-end="url(#a-ref)" />
+          <text x="596" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="16" fill="#6b6055">🗑</text>
+        </g>
+
+        <!-- Type row 4: pending -->
+        <g transform="translate(0, 204)">
+          <rect width="620" height="44" rx="8" fill="#fffdf8" stroke="#e2dacb" />
+          <rect x="10" y="8" width="28" height="28" rx="4" fill="#c79212" />
+          <rect x="46" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="56" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">pending</text>
+          <rect x="156" y="11" width="80" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="166" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="12" fill="#211c17">Dotted</text>
+          <rect x="246" y="11" width="100" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="256" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">Start: None</text>
+          <rect x="356" y="11" width="120" height="22" rx="4" fill="#f6f2ea" stroke="#e2dacb" />
+          <text x="366" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="#211c17">End: Filled arrow</text>
+          <line x1="488" y1="22" x2="584" y2="22" stroke="#c79212" stroke-width="2" stroke-dasharray="2 4" marker-end="url(#a-pen)" />
+          <text x="596" y="26" font-family="'IBM Plex Sans', sans-serif" font-size="16" fill="#6b6055">🗑</text>
+        </g>
+      </g>
+
+      <!-- Save button -->
+      <g transform="translate(0, 612)">
+        <rect width="80" height="36" rx="8" fill="#8a5a2b" />
+        <text x="40" y="23" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="500" fill="#fffdf8">Save</text>
+      </g>
+
+      <!-- Ko-fi at bottom -->
+      <g transform="translate(0, 668)">
+        <line x1="0" y1="0" x2="620" y2="0" stroke="#e2dacb" />
+        <rect y="20" width="160" height="32" rx="16" fill="#ff5e5b" />
+        <text x="80" y="40" text-anchor="middle" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="500" fill="#fffdf8">☕  Buy me a coffee</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- arrow defs -->
+  <defs>
+    <marker id="a-sup" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7d4f" /></marker>
+    <marker id="a-con" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2452e" /></marker>
+    <marker id="a-ref" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6db5" /></marker>
+    <marker id="a-pen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c79212" /></marker>
+  </defs>
+</svg>

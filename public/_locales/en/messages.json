@@ -1,0 +1,155 @@
+{
+  "extensionName": { "message": "ResearchCanvas" },
+  "extensionDescription": {
+    "message": "Save web pages, PDFs, and papers as cards on a visual canvas and link them with typed relations."
+  },
+
+  "popupOpenCanvas": { "message": "Open canvas" },
+  "popupSavePage": { "message": "Save this page" },
+  "popupSaving": { "message": "Saving…" },
+  "popupSaved": { "message": "Saved to toolbox." },
+  "popupSaveError": { "message": "This page can’t be saved (chrome:// etc. are not supported)." },
+  "popupSaveHint": {
+    "message": "Tip: select text on a page and right-click → ‘Save to ResearchCanvas’."
+  },
+  "popupKofi": { "message": "Support on Ko-fi" },
+
+  "navCanvas": { "message": "Canvas" },
+  "navSettings": { "message": "Settings" },
+  "loading": { "message": "Loading…" },
+
+  "toolboxTitle": { "message": "Toolbox" },
+  "toolboxItems": {
+    "message": "$COUNT$ items · shared across projects",
+    "placeholders": { "count": { "content": "$1", "example": "5" } }
+  },
+  "toolboxAddEmpty": { "message": "+ Empty card" },
+  "toolboxAddEmptyTip": { "message": "Add an empty memo card" },
+  "toolboxClearAll": { "message": "Clear all" },
+  "toolboxClearAllTip": { "message": "Clear the toolbox" },
+  "toolboxClearConfirm": {
+    "message": "Clear all cards from the toolbox? This cannot be undone."
+  },
+  "toolboxDeleteSelected": {
+    "message": "Delete selected ($COUNT$)",
+    "placeholders": { "count": { "content": "$1", "example": "3" } }
+  },
+  "toolboxEmptyTitle": { "message": "No cards yet" },
+  "toolboxEmptyHint": {
+    "message": "Select text on a webpage and right-click ‘Save to ResearchCanvas’, or use ‘+ Empty card’ to add one."
+  },
+  "toolboxSelectCard": { "message": "Select this card" },
+  "toolboxRemoveCard": { "message": "Remove from toolbox" },
+
+  "typeWeb": { "message": "Web" },
+  "typePdf": { "message": "PDF" },
+  "typePaper": { "message": "Paper" },
+  "typeNote": { "message": "Note" },
+
+  "cardOpenPdf": { "message": "Open PDF" },
+  "cardEdit": { "message": "Edit card" },
+  "cardCopyToToolbox": { "message": "Copy to toolbox" },
+  "cardRemoveFromCanvas": { "message": "Remove from canvas" },
+  "cardFieldTitle": { "message": "Title" },
+  "cardFieldUrl": { "message": "URL" },
+  "cardFieldColor": { "message": "Color" },
+  "cardColorAria": { "message": "Card color" },
+  "cardClearColor": { "message": "Clear color" },
+  "cardMemoPlaceholder": { "message": "Notes…" },
+  "paperCitations": {
+    "message": "Citations: $COUNT$",
+    "placeholders": { "count": { "content": "$1", "example": "120" } }
+  },
+  "noteDefaultTitle": { "message": "Untitled note" },
+
+  "relationPickLabel": { "message": "Choose a relation" },
+  "relationDelete": { "message": "Remove relation" },
+
+  "modePan": { "message": "Move (pan)" },
+  "modeSelect": { "message": "Box select" },
+
+  "selectionCount": {
+    "message": "$COUNT$ selected",
+    "placeholders": { "count": { "content": "$1", "example": "3" } }
+  },
+  "selectionGroup": { "message": "Group" },
+  "selectionColor": { "message": "Color" },
+  "selectionColorAria": { "message": "Change color of selected cards" },
+  "selectionDelete": { "message": "Delete" },
+
+  "groupNamePrompt": { "message": "Group name" },
+  "groupDefaultName": { "message": "Group" },
+  "groupRenameTip": { "message": "Rename group" },
+  "groupColorAria": { "message": "Group color" },
+  "groupColorTip": { "message": "Change color" },
+  "groupMoveTip": { "message": "Drag to move the group" },
+  "groupUngroupAria": { "message": "Ungroup this group" },
+  "groupUngroupTip": { "message": "Ungroup (keep cards)" },
+  "groupDeleteWithMembersAria": { "message": "Delete group with all its cards" },
+  "groupDeleteWithMembersTip": { "message": "Delete group and its cards" },
+  "groupDeleteWithMembersConfirm": {
+    "message": "Delete group ‘$NAME$’ and its $COUNT$ cards?",
+    "placeholders": {
+      "name": { "content": "$1", "example": "Sources" },
+      "count": { "content": "$2", "example": "5" }
+    }
+  },
+
+  "projectNew": { "message": "New project" },
+  "projectNamePrompt": { "message": "Project name" },
+  "projectRename": { "message": "Rename" },
+  "projectDelete": { "message": "Delete" },
+  "projectDeleteConfirm": {
+    "message": "Delete project ‘$NAME$’? Placements and relations will be removed (toolbox is preserved).",
+    "placeholders": { "name": { "content": "$1", "example": "Demo" } }
+  },
+
+  "settingsTitle": { "message": "Settings" },
+  "settingsPdfTitle": { "message": "Default PDF behavior" },
+  "settingsPdfDesc": {
+    "message": "How ‘Open PDF’ behaves on PDF and paper cards."
+  },
+  "settingsPdfTab": { "message": "New tab" },
+  "settingsPdfTabDesc": { "message": "Open in a new tab" },
+  "settingsPdfPip": { "message": "Picture in Picture" },
+  "settingsPdfPipDesc": { "message": "Open in a small floating window (Chrome 116+)" },
+
+  "settingsSelectionKeyTitle": { "message": "Selection modifier key" },
+  "settingsSelectionKeyDesc": {
+    "message": "Hold this key and click to add/remove a selection, or drag to box-select."
+  },
+
+  "settingsRelationsTitle": { "message": "Relation types" },
+  "settingsRelationsDesc": {
+    "message": "Name, color, line style, and start/end arrows per relation. Types can be added or removed."
+  },
+  "settingsAddType": { "message": "+ Add type" },
+  "settingsTypeColorAria": { "message": "Color" },
+  "settingsTypeNameAria": { "message": "Name" },
+  "settingsTypeDashAria": { "message": "Line style" },
+  "settingsTypeArrowStartAria": { "message": "Start arrow" },
+  "settingsTypeArrowEndAria": { "message": "End arrow" },
+  "settingsTypeDeleteAria": { "message": "Delete this type" },
+  "settingsTypeDeleteTip": { "message": "Delete" },
+  "settingsNoTypes": {
+    "message": "No types yet. Click ‘+ Add type’ to create one."
+  },
+  "settingsNewTypeName": { "message": "New relation" },
+  "settingsSave": { "message": "Save" },
+  "settingsSaved": { "message": "Saved" },
+
+  "dashSolid": { "message": "Solid" },
+  "dashDashed": { "message": "Dashed" },
+  "dashDotted": { "message": "Dotted" },
+
+  "arrowNone": { "message": "None" },
+  "arrowFilled": { "message": "Filled arrow" },
+  "arrowLine": { "message": "Line arrow" },
+  "arrowCircle": { "message": "Circle" },
+  "arrowDiamond": { "message": "Diamond" },
+
+  "arrowStartPrefix": { "message": "Start: " },
+  "arrowEndPrefix": { "message": "End: " },
+
+  "kofiCta": { "message": "Buy me a coffee" }
+}

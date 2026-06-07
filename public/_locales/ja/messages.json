@@ -1,0 +1,155 @@
+{
+  "extensionName": { "message": "ResearchCanvas" },
+  "extensionDescription": {
+    "message": "Web ページ・PDF・論文をカードとしてキャンバスに保存し、関係性で結びつけます。"
+  },
+
+  "popupOpenCanvas": { "message": "キャンバスを開く" },
+  "popupSavePage": { "message": "このページを保存" },
+  "popupSaving": { "message": "保存中…" },
+  "popupSaved": { "message": "道具箱に保存しました。" },
+  "popupSaveError": { "message": "このページは保存できません（chrome:// などは対象外）。" },
+  "popupSaveHint": {
+    "message": "Web ページでテキストを選択し、右クリック →「ResearchCanvas に保存」でも追加できます。"
+  },
+  "popupKofi": { "message": "Ko-fi で応援" },
+
+  "navCanvas": { "message": "キャンバス" },
+  "navSettings": { "message": "設定" },
+  "loading": { "message": "読み込み中…" },
+
+  "toolboxTitle": { "message": "道具箱" },
+  "toolboxItems": {
+    "message": "$COUNT$ 件・全プロジェクト共有",
+    "placeholders": { "count": { "content": "$1", "example": "5" } }
+  },
+  "toolboxAddEmpty": { "message": "＋ 空のカード" },
+  "toolboxAddEmptyTip": { "message": "空のメモカードを追加" },
+  "toolboxClearAll": { "message": "全削除" },
+  "toolboxClearAllTip": { "message": "道具箱を全削除" },
+  "toolboxClearConfirm": {
+    "message": "道具箱のカードをすべて削除しますか？この操作は元に戻せません。"
+  },
+  "toolboxDeleteSelected": {
+    "message": "選択削除（$COUNT$）",
+    "placeholders": { "count": { "content": "$1", "example": "3" } }
+  },
+  "toolboxEmptyTitle": { "message": "まだカードがありません" },
+  "toolboxEmptyHint": {
+    "message": "Web ページでテキストを選択し、右クリックから「ResearchCanvas に保存」を選ぶか、「＋ 空のカード」で追加できます。"
+  },
+  "toolboxSelectCard": { "message": "このカードを選択" },
+  "toolboxRemoveCard": { "message": "道具箱から削除" },
+
+  "typeWeb": { "message": "Web" },
+  "typePdf": { "message": "PDF" },
+  "typePaper": { "message": "論文" },
+  "typeNote": { "message": "メモ" },
+
+  "cardOpenPdf": { "message": "PDFを開く" },
+  "cardEdit": { "message": "カードを編集" },
+  "cardCopyToToolbox": { "message": "道具箱にコピー" },
+  "cardRemoveFromCanvas": { "message": "キャンバスから削除" },
+  "cardFieldTitle": { "message": "タイトル" },
+  "cardFieldUrl": { "message": "URL" },
+  "cardFieldColor": { "message": "色" },
+  "cardColorAria": { "message": "カードの色" },
+  "cardClearColor": { "message": "色をクリア" },
+  "cardMemoPlaceholder": { "message": "メモ…" },
+  "paperCitations": {
+    "message": "被引用 $COUNT$",
+    "placeholders": { "count": { "content": "$1", "example": "120" } }
+  },
+  "noteDefaultTitle": { "message": "無題のメモ" },
+
+  "relationPickLabel": { "message": "関係を選ぶ" },
+  "relationDelete": { "message": "関係を削除" },
+
+  "modePan": { "message": "移動（パン）" },
+  "modeSelect": { "message": "範囲選択" },
+
+  "selectionCount": {
+    "message": "$COUNT$ 件選択",
+    "placeholders": { "count": { "content": "$1", "example": "3" } }
+  },
+  "selectionGroup": { "message": "グループ化" },
+  "selectionColor": { "message": "色" },
+  "selectionColorAria": { "message": "選択カードの色をまとめて変更" },
+  "selectionDelete": { "message": "削除" },
+
+  "groupNamePrompt": { "message": "グループ名" },
+  "groupDefaultName": { "message": "グループ" },
+  "groupRenameTip": { "message": "グループ名を変更" },
+  "groupColorAria": { "message": "グループの色" },
+  "groupColorTip": { "message": "色を変更" },
+  "groupMoveTip": { "message": "ドラッグでグループ移動" },
+  "groupUngroupAria": { "message": "このグループを解除" },
+  "groupUngroupTip": { "message": "グループ解除（カードは残す）" },
+  "groupDeleteWithMembersAria": { "message": "グループとメンバーごと削除" },
+  "groupDeleteWithMembersTip": { "message": "メンバーごと削除" },
+  "groupDeleteWithMembersConfirm": {
+    "message": "グループ「$NAME$」とそのカード $COUNT$ 枚をすべて削除しますか？",
+    "placeholders": {
+      "name": { "content": "$1", "example": "出典" },
+      "count": { "content": "$2", "example": "5" }
+    }
+  },
+
+  "projectNew": { "message": "新しいプロジェクト" },
+  "projectNamePrompt": { "message": "プロジェクト名" },
+  "projectRename": { "message": "名前変更" },
+  "projectDelete": { "message": "削除" },
+  "projectDeleteConfirm": {
+    "message": "プロジェクト「$NAME$」を削除しますか？配置や関係は失われます（道具箱は残ります）。",
+    "placeholders": { "name": { "content": "$1", "example": "Demo" } }
+  },
+
+  "settingsTitle": { "message": "設定" },
+  "settingsPdfTitle": { "message": "PDF のデフォルト表示方法" },
+  "settingsPdfDesc": {
+    "message": "PDF / 論文カードの「PDFを開く」を押したときの動作。"
+  },
+  "settingsPdfTab": { "message": "別タブ" },
+  "settingsPdfTabDesc": { "message": "新しいタブで開く" },
+  "settingsPdfPip": { "message": "ピクチャーインピクチャー" },
+  "settingsPdfPipDesc": { "message": "小窓で開く（Chrome 116+）" },
+
+  "settingsSelectionKeyTitle": { "message": "選択の修飾キー" },
+  "settingsSelectionKeyDesc": {
+    "message": "このキーを押しながらクリックで追加/解除、ドラッグで矩形選択になります。"
+  },
+
+  "settingsRelationsTitle": { "message": "関係の種類" },
+  "settingsRelationsDesc": {
+    "message": "関係ごとに 名前・色・線種・始点/終点の矢印 を設定。種類は追加・削除できます。"
+  },
+  "settingsAddType": { "message": "＋ 線種を追加" },
+  "settingsTypeColorAria": { "message": "色" },
+  "settingsTypeNameAria": { "message": "名前" },
+  "settingsTypeDashAria": { "message": "線種" },
+  "settingsTypeArrowStartAria": { "message": "始点の矢印" },
+  "settingsTypeArrowEndAria": { "message": "終点の矢印" },
+  "settingsTypeDeleteAria": { "message": "この種類を削除" },
+  "settingsTypeDeleteTip": { "message": "削除" },
+  "settingsNoTypes": {
+    "message": "種類がありません。「＋ 線種を追加」で作成してください。"
+  },
+  "settingsNewTypeName": { "message": "新しい関係" },
+  "settingsSave": { "message": "保存" },
+  "settingsSaved": { "message": "保存しました" },
+
+  "dashSolid": { "message": "実線" },
+  "dashDashed": { "message": "破線" },
+  "dashDotted": { "message": "点線" },
+
+  "arrowNone": { "message": "なし" },
+  "arrowFilled": { "message": "矢印（塗り）" },
+  "arrowLine": { "message": "矢印（線）" },
+  "arrowCircle": { "message": "丸" },
+  "arrowDiamond": { "message": "ひし形" },
+
+  "arrowStartPrefix": { "message": "始：" },
+  "arrowEndPrefix": { "message": "終：" },
+
+  "kofiCta": { "message": "Ko-fi で応援" }
+}
